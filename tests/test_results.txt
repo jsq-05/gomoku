@@ -1,0 +1,18 @@
+test_ai_blocks_opponent_four (test_board.TestAI.test_ai_blocks_opponent_four)
+对手（黑）有冲四：左端被白堵，右端唯一空位必须封堵。 ... ok
+test_ai_returns_valid_empty_move (test_board.TestAI.test_ai_returns_valid_empty_move) ... ok
+test_ai_takes_winning_five (test_board.TestAI.test_ai_takes_winning_five)
+AI（白）自己已有活四，应直接成五。 ... ok
+test_cannot_place_on_occupied (test_board.TestBoard.test_cannot_place_on_occupied) ... ok
+test_coordinate_notation (test_board.TestBoard.test_coordinate_notation) ... ok
+test_diagonal_five_wins (test_board.TestBoard.test_diagonal_five_wins) ... ok
+test_draw_when_board_full (test_board.TestBoard.test_draw_when_board_full) ... ok
+test_horizontal_five_wins (test_board.TestBoard.test_horizontal_five_wins) ... ok
+test_turn_switches_after_place (test_board.TestBoard.test_turn_switches_after_place) ... ok
+test_undo_clears_win (test_board.TestBoard.test_undo_clears_win) ... ok
+test_undo_restores_state (test_board.TestBoard.test_undo_restores_state) ... ok
+
+----------------------------------------------------------------------
+Ran 11 tests in 0.001s
+
+OK

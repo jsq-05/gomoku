@@ -1,0 +1,23 @@
+# Python
+__pycache__/
+*.py[cod]
+*.egg-info/
+.venv/
+venv/
+
+# 测试与覆盖率
+.pytest_cache/
+.coverage
+htmlcov/
+
+# 导出的棋谱
+gomoku_record_*.txt
+
+# IDE / 系统
+.idea/
+.vscode/
+.DS_Store
+
+# 工具临时目录与课程资料（不属于代码仓库）
+.tmp-tool-results/
+*.pptx
